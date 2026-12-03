@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Pastel Budget</title>
+  <meta name="description" content="A swipe-to-log daily budget.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Budget">
+  <meta name="theme-color" content="#FBFAFE" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#191722" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <div class="tint" id="tint"></div>
+  <main class="view" id="view"></main>
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+  <div class="backdrop" id="backdrop"></div>
+  <form class="sheet" id="sheet" aria-label="Edit transaction"></form>
+  <div class="toast" id="toast" role="status"></div>
+  <input type="file" id="import-file" accept="application/json,.json" hidden>
+</body>
+</html>
